@@ -1,0 +1,39 @@
+    {% extends "base.html" %}
+    {% load static %}
+    {% block title %}Gallery{% endblock %}
+
+    {% block content %}
+    <h1 class="h3 mb-3">Gallery</h1>
+
+    <div class="row g-4">
+  <div class="col-12 col-md-6 col-lg-4">
+    <div class="card shadow-sm h-100">
+      <img src="{% static 'img/kegiatan1.jpeg' %}" class="card-img-top gallery-img" alt="Kegiatan 1">
+      <div class="card-body">
+        <h5 class="card-title">Kegiatan 1</h5>
+        <p class="card-text">Jalan Santai</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-12 col-md-6 col-lg-4">
+    <div class="card shadow-sm h-100">
+      <img src="{% static 'img/kegiatan2.jpeg' %}" class="card-img-top gallery-img" alt="Kegiatan 2">
+      <div class="card-body">
+        <h5 class="card-title">Kegiatan 2</h5>
+        <p class="card-text">Rapat</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-12 col-md-6 col-lg-4">
+    <div class="card shadow-sm h-100">
+      <img src="{% static 'img/kegiatan3.jpeg' %}" class="card-img-top gallery-img" alt="Kegiatan 3">
+      <div class="card-body">
+        <h5 class="card-title">Kegiatan 3</h5>
+        <p class="card-text">Malam Renungan</p>
+      </div>
+    </div>
+  </div>
+</div>
+    {% endblock %}

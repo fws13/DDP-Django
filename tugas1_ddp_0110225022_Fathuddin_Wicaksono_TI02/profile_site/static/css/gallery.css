@@ -1,0 +1,5 @@
+.gallery-img {
+  width: 100%;
+  height: 220px;        /* samakan tinggi semua gambar */
+  object-fit: cover;    /* crop rapi biar proporsional */
+}
